@@ -1,5 +1,7 @@
 # perfusion2mni
 
+![perfusion2mni — CTP Tmax map to NCCT lesion to MNI152 eloquent regions](docs/overview.png)
+
 Register a CT-perfusion lesion mask (e.g. a Tmax threshold map) from native
 perfusion space into the **MNI152** template, using the patient's non-contrast
 CT (NCCT) as an anatomical bridge:
