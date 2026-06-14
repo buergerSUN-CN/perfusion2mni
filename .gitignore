@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+# never commit imaging data / outputs
+out/
+*.nii
+*.nii.gz
+*.dcm

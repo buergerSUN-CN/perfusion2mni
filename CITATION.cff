@@ -1,0 +1,28 @@
+# Citation metadata — https://citation-file-format.github.io
+# TODO once the accompanying paper is out: add a `preferred-citation:` block
+# (journal article, with `doi:`) so the software and the paper can both be cited.
+cff-version: 1.2.0
+title: "perfusion2mni: register CT perfusion lesion masks into MNI space via NCCT"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Sun
+    given-names: Hanyao
+    email: sunhanyao@outlook.com
+    affiliation: First Affiliated Hospital of Nanjing Medical University
+    orcid: "https://orcid.org/0000-0001-5194-6670"
+abstract: >-
+  A small, deterministic ANTs-based pipeline that warps a CT-perfusion lesion
+  mask (e.g. a Tmax threshold map) from native CT-perfusion space into the
+  MNI152 template, using the patient's non-contrast CT as an anatomical bridge.
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/buergerSUN-CN/perfusion2mni"
+url: "https://github.com/buergerSUN-CN/perfusion2mni"
+keywords:
+  - neuroimaging
+  - image registration
+  - CT perfusion
+  - MNI152
+  - ANTs
+  - stroke

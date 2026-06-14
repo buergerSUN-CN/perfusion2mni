@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perfusion2mni"
+version = "0.1.0"
+description = "Register CT perfusion lesion masks into MNI space via NCCT"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Hanyao Sun", email = "sunhanyao@outlook.com" }]
+keywords = ["neuroimaging", "registration", "CT perfusion", "MNI", "ANTs", "stroke"]
+dependencies = [
+    "antspyx>=0.4.2",
+    "SimpleITK>=2.2",
+    "numpy>=1.23",
+    "scipy>=1.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/buergerSUN-CN/perfusion2mni"
+Repository = "https://github.com/buergerSUN-CN/perfusion2mni"
+Issues = "https://github.com/buergerSUN-CN/perfusion2mni/issues"
+
+[project.scripts]
+perfusion2mni = "perfusion2mni.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["perfusion2mni*"]
